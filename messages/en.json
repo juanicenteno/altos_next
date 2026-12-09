@@ -1,0 +1,122 @@
+{
+  "common": {
+    "nav": { "home": "Home", "rooms": "Rooms", "services": "Services", "photos": "Photos", "location": "Getting here", "contact": "Contact" },
+    "menu": "Menu", "close": "Close", "skip": "Skip to content", "mainNav": "Main", "footerNav": "Footer",
+    "logoAlt": "Altos del Iguazú Hotel", "homeLink": "Altos del Iguazú Hotel, go to home page", "tagline": "Hotel · Puerto Iguazú",
+    "reserve": "Book", "reserveNow": "Book now", "whatsapp": "WhatsApp", "askWhatsapp": "Ask on WhatsApp", "writeWhatsapp": "Message us on WhatsApp",
+    "viewRooms": "See rooms", "viewRoom": "See room", 
+    "language": "Language", "seeRates": "See rates",
+    "footer": { "sections": "Sections", "contact": "Contact", "address": "Av. de los Trabajadores 100, N3370 Puerto Iguazú, Misiones, Argentina", "maps": "See on Google Maps", "tripadvisor": "Reviews on Tripadvisor", "rights": "All rights reserved.", "madeBy": "Developed by" }
+  },
+  "booking": {
+    "arrival": "Check-in date", "departure": "Check-out date", "guests": "Number of guests",
+    "persons": "{count, plural, one {# guest} other {# guests}}",
+    "promo": "Do you have a promo code? (optional)", "submit": "See availability and prices", "chooseDates": "Choose your dates", "promoShort": "Promo code", "datesTitle": "Arrival – Departure", "guestsTitle": "Guests", "codeTitle": "Code", "seePrices": "See prices", "panelTitle": "Check availability", "errArrival": "Choose your arrival date", "errDeparture": "Choose your departure date", "note": "You will see rooms and live prices.",
+    "nights": "{count, plural, one {# night} other {# nights}}", "calendarTitle": "Choose the dates of your stay", "clearDates": "Clear dates", "done": "Done",
+    "pickArrival": "Choose your arrival day.", "pickDeparture": "Arrival: {date}. Now choose your departure day.", "rangeChosen": "Arrival {from}, departure {to}: {nights}.",
+    "adults": "{count, plural, one {# adult} other {# adults}}", "kids": "{count, plural, one {# child} other {# children}}",
+    "adultsLabel": "Adults", "adultsHint": "16 years or older", "kidsLabel": "Children", "kidsHint": "Ages 0 to 15",
+    "addAdult": "Add an adult", "removeAdult": "Remove an adult", "addKid": "Add a child", "removeKid": "Remove a child",
+    "childAge": "Age of child {n}", "ageAtTrip": "Age at the time of the trip.", "choose": "Choose", "ageOpt": "{count, plural, =0 {Under 1 year} one {# year} other {# years}}",
+    "maxGuests": "Maximum 4 people per room.", "maxKids": "Maximum 2 children per room.", "babyNote": "Babies aged 0 to 2 don't count toward the maximum (1 per room).",
+    "errAge": "Enter each child's age", "roomFor": "This room is for up to {count} people."
+  },
+  "meta": {
+    "default": "Hotel with pool in Puerto Iguazú, 20 min from Iguazú Falls | Altos del Iguazú",
+    "template": "%s | Altos del Iguazú Hotel",
+    "home": { "title": "Hotel with pool in Puerto Iguazú, 20 min from Iguazú Falls | Altos del Iguazú", "description": "Hotel in Puerto Iguazú with breakfast, pool and parking included. 20 minutes from Iguazú Falls and two blocks from La Aripuca." },
+    "rooms": { "title": "Rooms: double, triple and quadruple", "description": "Double, triple and quadruple rooms in Puerto Iguazú, with air conditioning, private bathroom, Wi-Fi and breakfast included." },
+    "services": { "title": "Services: breakfast, pool and parking", "description": "Buffet breakfast, outdoor pool, bar, guarded parking and free Wi-Fi included in your stay at Altos del Iguazú." },
+    "gallery": { "title": "Hotel photos", "description": "Real photos of the pool, garden, rooms and breakfast at Altos del Iguazú Hotel in Puerto Iguazú." },
+    "location": { "title": "Getting here and things to do in Puerto Iguazú", "description": "Where Altos del Iguazú is: 20 minutes from Iguazú Falls and two blocks from La Aripuca. Ideas to plan your day in Iguazú." },
+    "contact": { "title": "Contact", "description": "Message us on WhatsApp or email to ask about availability and prices at Altos del Iguazú Hotel, Puerto Iguazú." },
+    "reserve": { "title": "Book", "description": "Choose your dates and check availability at Altos del Iguazú Hotel, Puerto Iguazú." }
+  },
+  "home": {
+    "tag": "3-star hotel · Puerto Iguazú, Misiones",
+    "heroAlt": "The hotel pool seen from above, with yellow umbrellas and palm trees",
+    "title": "Hotel in Puerto Iguazú, 20 minutes from Iguazú Falls",
+    "lead": "Breakfast, pool and parking included in your stay.",
+    "factsLabel": "Key facts",
+    "facts": {
+      "cataratas": { "big": "20 min", "text": "to Iguazú Falls" },
+      "aripuca": { "big": "2 blocks", "text": "to La Aripuca, on foot" },
+      "included": { "big": "Included", "text": "breakfast, pool and Wi-Fi" },
+      "parking": { "big": "Free", "text": "guarded parking, 24 hours" }
+    },
+    "roomsTitle": "Our rooms", "roomsText": "All with air conditioning, TV, private bathroom and breakfast included. Choose by how many people are travelling.",
+    "includesTitle": "All of this is included in your stay", "includesText": "No surprises: what you see here comes with your booking.", "allServices": "See all services",
+    "photosTitle": "See the hotel", "photosText": "Pool, garden, rooms and breakfast. These are real photos of the hotel.", "allPhotos": "See all photos",
+    "locationTitle": "Location", "locationText": "We are in Puerto Iguazú. Iguazú Falls are 20 minutes away and La Aripuca is two blocks away, on foot. 100 metres from the hotel there is a shopping mall open until midnight.", "locationBtn": "Getting here and things to do",
+    "doubtTitle": "Any questions?", "doubtText": "Message us on WhatsApp. We reply with availability and price.",
+    "faqTitle": "Frequently asked questions"
+  },
+  "rooms": {
+    "title": "Rooms", "intro": "Three room types, all with breakfast, pool and parking included.", "headAlt": "Triple room at the hotel",
+    "upTo": "Up to {n} guests", "breakfast": "Breakfast included", "schedule": "Check-in {in} · Check-out {out}", "bookTitle": "Book this room", "priceNote": "The price depends on the date: choose your dates and see it right away.", "back": "← All rooms", "whatHas": "What this room has", "capacity": "Sleeps {n} people", "photoAlt": "{name}, photo {n}",
+    "pageTitle": "{name} in Puerto Iguazú",
+    "items": {
+      "doble": { "name": "Double Room", "short": "For 2 people, with air conditioning, TV and private bathroom.", "beds": "1 sommier bed", "bedFeature": "Double sommier bed",
+        "long": "A comfortable, practical room with a large sommier bed, air conditioning, television and private bathroom. Ideal for couples or for anyone travelling alone who wants a good rest. Includes free Wi-Fi, safe and hair dryer." },
+      "triple": { "name": "Triple Room", "short": "For 3 people: one double bed and one single bed.", "beds": "Double bed + 1 single", "bedFeature": "Double sommier bed + single bed",
+        "long": "A spacious room for small families or groups of friends. It has a double sommier bed and a single bed, air conditioning, television, private bathroom and safe. Includes free Wi-Fi and hair dryer." },
+      "cuadruple": { "name": "Quadruple Room", "short": "For 4 people: one double bed and two single beds.", "beds": "Double bed + 2 singles", "bedFeature": "Double sommier bed + 2 single beds",
+        "long": "The largest room in the hotel, made for families or groups of up to 4 people. It has a double sommier bed and two single beds, private bathroom with hair dryer, air conditioning, television, safe and free Wi-Fi." }
+    },
+    "features": { "ac": "Air conditioning", "tv": "Television", "bath": "Private bathroom", "wifi": "Free Wi-Fi", "safe": "Safe", "hair": "Hair dryer", "breakfast": "Buffet breakfast included", "pool": "Outdoor pool", "parking": "Free parking" }
+  },
+  "services": {
+    "title": "Services", "intro": "What your stay includes and what you can use during your visit.", "headAlt": "Pool lit up at night",
+    "breakfastAlt": "Breakfast buffet with fruit and juices", "gardenAlt": "Garden with a daybed and tables next to the pool",
+    "items": {
+      "breakfast": { "t": "Buffet breakfast", "d": "Every morning from 7:00 to 10:00, included in the price." },
+      "pool": { "t": "Outdoor pool", "d": "Open from 10:00 until midnight. Reception lends you pool towels." },
+      "bar": { "t": "Pool bar", "d": "Every day from 18:00 to 23:00: drinks, soft drinks, smoothies, empanadas and toasted sandwiches." },
+      "parking": { "t": "Parking", "d": "Guarded 24 hours a day, at no extra cost." },
+      "wifi": { "t": "Free Wi-Fi", "d": "Throughout the hotel and in the rooms." },
+      "rooms": { "t": "In every room", "d": "Air conditioning, TV, private bathroom, safe, hair dryer and daily cleaning." }
+    }
+  },
+  "gallery": {
+    "title": "Hotel photos", "intro": "Tap a photo to see it larger.", "headAlt": "The pool at night, seen from above",
+    "filterLabel": "Gallery categories", "more": "See more photos",
+    "categories": { "all": "All", "pool": "Pool and garden", "rooms": "Rooms", "breakfast": "Breakfast", "hotel": "The hotel" },
+    "lightbox": { "previous": "Previous photo", "next": "Next photo", "close": "Close", "download": "Download", "share": "Share", "play": "Start slideshow", "pause": "Pause slideshow" },
+    "alt": {
+      "1": "Hotel façade at night with the lit sign", "2": "Pool seen from above, with yellow umbrellas", "3": "Pool and sun deck seen from above", "4": "Garden and pool with yellow umbrellas",
+      "5": "Garden with a daybed and tables next to the pool", "6": "Pool in daylight surrounded by palm trees", "7": "Pool lit in blue at night", "8": "Daybed with yellow cushions",
+      "9": "Hanging chairs in the garden among the palm trees", "10": "Relaxing corner with a daybed and stairs", "11": "Brick corridor with grass between the rooms", "12": "Pool at night seen from above",
+      "13": "Double room with sommier bed", "14": "Room with TV, air conditioning and desk", "15": "Triple room with a double bed and single beds", "16": "Room with a double bed and two single beds",
+      "17": "Room with a double bed and two single beds", "18": "Room with a double bed and one single bed", "19": "Private bathroom with shower", "20": "Double room with wardrobe and sommier bed",
+      "21": "Breakfast served: coffee, toast, fruit and croissants", "22": "Breakfast buffet with fruit and juices", "23": "Coffee with milk, cake and fruit at breakfast"
+    }
+  },
+  "location": {
+    "title": "Getting here and things to do", "intro": "We are in Puerto Iguazú, close to everything you want to see.", "headAlt": "Hotel façade at night", "openMaps": "Open in Google Maps",
+    "dayTitle": "A possible day in Iguazú", "dayText": "One idea to make the most of your day, from morning to night.", "placesTitle": "Places near the hotel",
+    "day": {
+      "d1": { "t": "Breakfast at the hotel", "d": "Buffet included. Served until 10:00." },
+      "d2": { "t": "Off to the Falls", "d": "It is 20 minutes from the hotel. Going early is best: fewer people and less heat." },
+      "d3": { "t": "Back to the pool", "d": "To rest after walking. Ask for towels at reception." },
+      "d4": { "t": "Pool bar", "d": "Opens at 18:00 and closes at 23:00." },
+      "d5": { "t": "A walk to La Aripuca", "d": "It is two blocks away, you can walk there. The IPS mall is 100 metres away." }
+    },
+    "places": {
+      "aripuca": { "t": "La Aripuca", "d": "A cultural and ecological attraction. Two blocks from the hotel, you can visit on foot." },
+      "ips": { "t": "IPS Mall", "d": "Shopping centre 100 metres from the hotel. Open until midnight." },
+      "cultura": { "t": "Cultura Park", "d": "Attractions designed for the little ones." },
+      "fly": { "t": "Fly Park", "d": "Fun and adventure for those looking for some action." },
+      "guira": { "t": "Güirá Oga", "d": "A bird refuge to get to know the nature of the area." }
+    }
+  },
+  "contact": { "form": { "title": "Send us your enquiry", "name": "Name", "email": "Email", "phone": "Phone", "message": "Message", "messagePh": "Tell us what you need: dates, number of guests, questions…", "checkIn": "Check-in (optional)", "checkOut": "Check-out (optional)", "send": "Send enquiry", "sending": "Sending…", "ok": "Done! We received your message and will reply soon.", "error": "We could not send your message. Please try again or write to us on WhatsApp.", "required": "Required fields" }, "title": "Contact", "intro": "Write to us and we will reply with availability and price.", "headAlt": "Brick corridor with grass", "whatsapp": "WhatsApp", "email": "Email", "location": "Location", "openMaps": "Open in Google Maps", "faqTitle": "Frequently asked questions" },
+  "reserve": { "title": "Book your stay", "text": "Choose your dates and how many people are travelling. You will see the prices for your dates, with breakfast, pool and parking included.", "alt": "Prefer to talk to a person?", "altLink": "Message us on WhatsApp" },
+  "faq": {
+    "hours": { "q": "What time are check-in and check-out?", "a": "Check-in is from 13:00 and check-out is before 10:00. Breakfast is served from 7:00 to 10:00." },
+    "kids": { "q": "Do you accept children and pets?", "a": "Yes, children are welcome. People under 18 cannot book without an adult. Children up to 2 years old share the room with their parents (maximum two minors per room). For now the hotel does not accept pets." },
+    "cleaning": { "q": "What does cleaning include?", "a": "All rooms have shampoo, conditioner and soap, plus daily cleaning. At reception you can ask for pool towels." },
+    "near": { "q": "What is there to do near the hotel?", "a": "La Aripuca is two blocks away; there is also Cultura Park for the little ones, Fly Park and the Güirá Oga bird refuge. Iguazú Falls are 20 minutes away." },
+    "book": { "q": "How do I book?", "a": "Choose your dates in the search form, see the available rooms with their price and book online. If you prefer, you can also message us on WhatsApp." }
+  },
+  "notFound": { "title": "We couldn't find this page", "text": "The link may be old or have a mistake.", "back": "Back to home" }
+}

@@ -1,0 +1,122 @@
+{
+  "common": {
+    "nav": { "home": "Inicio", "rooms": "Habitaciones", "services": "Servicios", "photos": "Fotos", "location": "Cómo llegar", "contact": "Contacto" },
+    "menu": "Menú", "close": "Cerrar", "skip": "Saltar al contenido", "mainNav": "Principal", "footerNav": "Pie de página",
+    "logoAlt": "Altos del Iguazú Hotel", "homeLink": "Altos del Iguazú Hotel, ir al inicio", "tagline": "Hotel · Puerto Iguazú",
+    "reserve": "Reservar", "reserveNow": "Reservar ahora", "whatsapp": "WhatsApp", "askWhatsapp": "Consultar por WhatsApp", "writeWhatsapp": "Escribir por WhatsApp",
+    "viewRooms": "Ver habitaciones", "viewRoom": "Ver habitación", 
+    "language": "Idioma", "seeRates": "Ver tarifas",
+    "footer": { "sections": "Secciones", "contact": "Contacto", "address": "Av. de los Trabajadores 100, N3370 Puerto Iguazú, Misiones, Argentina", "maps": "Ver en Google Maps", "tripadvisor": "Opiniones en Tripadvisor", "rights": "Todos los derechos reservados.", "madeBy": "Desarrollado por" }
+  },
+  "booking": {
+    "arrival": "Fecha de llegada", "departure": "Fecha de salida", "guests": "Cantidad de personas",
+    "persons": "{count, plural, one {# persona} other {# personas}}",
+    "promo": "¿Tenés un código promocional? (opcional)", "submit": "Ver disponibilidad y precios", "chooseDates": "Elegí tus fechas", "promoShort": "Código promocional", "datesTitle": "Llegada – Salida", "guestsTitle": "Huéspedes", "codeTitle": "Código", "seePrices": "Ver precios", "panelTitle": "Buscá disponibilidad", "errArrival": "Elegí la fecha de llegada", "errDeparture": "Elegí la fecha de salida", "note": "Vas a ver habitaciones y precios en tiempo real.",
+    "nights": "{count, plural, one {# noche} other {# noches}}", "calendarTitle": "Elegí las fechas de tu estadía", "clearDates": "Borrar fechas", "done": "Listo",
+    "pickArrival": "Elegí el día de llegada.", "pickDeparture": "Llegada: {date}. Ahora elegí el día de salida.", "rangeChosen": "Llegada {from}, salida {to}: {nights}.",
+    "adults": "{count, plural, one {# adulto} other {# adultos}}", "kids": "{count, plural, one {# niño} other {# niños}}",
+    "adultsLabel": "Adultos", "adultsHint": "16 años o más", "kidsLabel": "Niños", "kidsHint": "De 0 a 15 años",
+    "addAdult": "Agregar un adulto", "removeAdult": "Quitar un adulto", "addKid": "Agregar un niño", "removeKid": "Quitar un niño",
+    "childAge": "Edad del niño {n}", "ageAtTrip": "Edad al momento del viaje.", "choose": "Elegir", "ageOpt": "{count, plural, =0 {Menos de 1 año} one {# año} other {# años}}",
+    "maxGuests": "Máximo 4 personas por habitación.", "maxKids": "Máximo 2 niños por habitación.", "babyNote": "Los bebés de 0 a 2 años no cuentan en el máximo (1 por habitación).",
+    "errAge": "Indicá la edad de cada niño", "roomFor": "Esta habitación es para hasta {count} personas."
+  },
+  "meta": {
+    "default": "Hotel con piscina en Puerto Iguazú, a 20 min de las Cataratas | Altos del Iguazú",
+    "template": "%s | Altos del Iguazú Hotel",
+    "home": { "title": "Hotel con piscina en Puerto Iguazú, a 20 min de las Cataratas | Altos del Iguazú", "description": "Hotel en Puerto Iguazú con desayuno, pileta y estacionamiento incluidos. A 20 minutos de las Cataratas y a dos cuadras de La Aripuca." },
+    "rooms": { "title": "Habitaciones: doble, triple y cuádruple", "description": "Habitaciones dobles, triples y cuádruples en Puerto Iguazú, con aire acondicionado, baño privado, Wi-Fi y desayuno incluido." },
+    "services": { "title": "Servicios: desayuno, pileta y estacionamiento", "description": "Desayuno buffet, pileta al aire libre, bar, estacionamiento vigilado y Wi-Fi gratis incluidos en tu estadía en Altos del Iguazú." },
+    "gallery": { "title": "Fotos del hotel", "description": "Fotos reales de la pileta, el jardín, las habitaciones y el desayuno de Altos del Iguazú Hotel, en Puerto Iguazú." },
+    "location": { "title": "Cómo llegar y qué hacer en Puerto Iguazú", "description": "Ubicación de Altos del Iguazú: a 20 minutos de las Cataratas y a dos cuadras de La Aripuca. Ideas para organizar tu día en Iguazú." },
+    "contact": { "title": "Contacto", "description": "Escribinos por WhatsApp o email para consultar disponibilidad y precios en Altos del Iguazú Hotel, Puerto Iguazú." },
+    "reserve": { "title": "Reservar", "description": "Elegí tus fechas y consultá disponibilidad en Altos del Iguazú Hotel, Puerto Iguazú." }
+  },
+  "home": {
+    "tag": "Hotel 3 estrellas · Puerto Iguazú, Misiones",
+    "heroAlt": "Pileta del hotel vista desde arriba, con sombrillas amarillas y palmeras",
+    "title": "Hotel en Puerto Iguazú, a 20 minutos de las Cataratas",
+    "lead": "Desayuno, pileta y estacionamiento incluidos en tu estadía.",
+    "factsLabel": "Datos principales",
+    "facts": {
+      "cataratas": { "big": "20 min", "text": "a las Cataratas del Iguazú" },
+      "aripuca": { "big": "2 cuadras", "text": "a La Aripuca, se va caminando" },
+      "included": { "big": "Incluido", "text": "desayuno, pileta y Wi-Fi" },
+      "parking": { "big": "Gratis", "text": "estacionamiento vigilado las 24 hs" }
+    },
+    "roomsTitle": "Nuestras habitaciones", "roomsText": "Todas con aire acondicionado, TV, baño privado y desayuno incluido. Elegí según cuántas personas viajan.",
+    "includesTitle": "Todo esto está incluido en tu estadía", "includesText": "Sin sorpresas: lo que ves acá ya viene con tu reserva.", "allServices": "Ver todos los servicios",
+    "photosTitle": "Conocé el hotel", "photosText": "Pileta, jardín, habitaciones y desayuno. Estas son fotos reales del hotel.", "allPhotos": "Ver todas las fotos",
+    "locationTitle": "Ubicación", "locationText": "Estamos en Puerto Iguazú. Las Cataratas del Iguazú quedan a 20 minutos y La Aripuca a dos cuadras, a pie. A 100 metros hay un shopping abierto hasta la medianoche.", "locationBtn": "Cómo llegar y qué hacer",
+    "doubtTitle": "¿Tenés una duda?", "doubtText": "Escribinos por WhatsApp. Te respondemos con disponibilidad y precio.",
+    "faqTitle": "Preguntas frecuentes"
+  },
+  "rooms": {
+    "title": "Habitaciones", "intro": "Tres tipos de habitación, todas con desayuno, pileta y estacionamiento incluidos.", "headAlt": "Habitación triple del hotel",
+    "upTo": "Hasta {n} personas", "breakfast": "Desayuno incluido", "schedule": "Entrada {in} h · Salida {out} h", "bookTitle": "Reservá esta habitación", "priceNote": "El precio cambia según la fecha: elegí tus fechas y lo ves al instante.", "back": "← Todas las habitaciones", "whatHas": "Qué tiene esta habitación", "capacity": "Capacidad para {n} personas", "photoAlt": "{name}, foto {n}",
+    "pageTitle": "{name} en Puerto Iguazú",
+    "items": {
+      "doble": { "name": "Habitación Doble", "short": "Para 2 personas, con aire acondicionado, TV y baño privado.", "beds": "1 cama sommier", "bedFeature": "Cama doble sommier",
+        "long": "Una habitación cómoda y práctica, con una cama sommier amplia, aire acondicionado, televisión y baño privado. Ideal para parejas o para quien viaja solo y quiere descansar bien. Incluye Wi-Fi gratis, caja de seguridad y secador de pelo." },
+      "triple": { "name": "Habitación Triple", "short": "Para 3 personas: una cama doble y una individual.", "beds": "Cama doble + 1 individual", "bedFeature": "Cama doble sommier + cama individual",
+        "long": "Una habitación espaciosa para familias pequeñas o grupos de amigos. Tiene una cama doble sommier y una cama individual, aire acondicionado, televisión, baño privado y caja de seguridad. Incluye Wi-Fi gratis y secador de pelo." },
+      "cuadruple": { "name": "Habitación Cuádruple", "short": "Para 4 personas: una cama doble y dos individuales.", "beds": "Cama doble + 2 individuales", "bedFeature": "Cama doble sommier + 2 camas individuales",
+        "long": "La más amplia del hotel, pensada para familias o grupos de hasta 4 personas. Tiene una cama doble sommier y dos camas individuales, baño privado con secador de pelo, aire acondicionado, televisión, caja de seguridad y Wi-Fi gratis." }
+    },
+    "features": { "ac": "Aire acondicionado", "tv": "Televisión", "bath": "Baño privado", "wifi": "Wi-Fi gratis", "safe": "Caja de seguridad", "hair": "Secador de pelo", "breakfast": "Desayuno buffet incluido", "pool": "Pileta al aire libre", "parking": "Estacionamiento sin costo" }
+  },
+  "services": {
+    "title": "Servicios", "intro": "Lo que incluye tu estadía y lo que podés usar durante tu visita.", "headAlt": "Pileta iluminada por la noche",
+    "breakfastAlt": "Buffet de desayuno con frutas y jugos", "gardenAlt": "Jardín con cama balinesa y mesas junto a la pileta",
+    "items": {
+      "breakfast": { "t": "Desayuno buffet", "d": "Todas las mañanas de 7:00 a 10:00, incluido en el precio." },
+      "pool": { "t": "Pileta al aire libre", "d": "Abierta de 10:00 a medianoche. En recepción te prestan toallas para la pileta." },
+      "bar": { "t": "Bar de la pileta", "d": "Todos los días de 18:00 a 23:00: tragos, gaseosas, licuados, empanadas y tostados." },
+      "parking": { "t": "Estacionamiento", "d": "Vigilado las 24 horas, sin costo adicional." },
+      "wifi": { "t": "Wi-Fi gratis", "d": "En todo el hotel y en las habitaciones." },
+      "rooms": { "t": "En cada habitación", "d": "Aire acondicionado, TV, baño privado, caja de seguridad, secador y limpieza diaria." }
+    }
+  },
+  "gallery": {
+    "title": "Fotos del hotel", "intro": "Tocá una foto para verla en grande.", "headAlt": "Pileta de noche vista desde arriba",
+    "filterLabel": "Categorías de la galería", "more": "Ver más fotos",
+    "categories": { "all": "Todas", "pool": "Pileta y jardín", "rooms": "Habitaciones", "breakfast": "Desayuno", "hotel": "El hotel" },
+    "lightbox": { "previous": "Foto anterior", "next": "Foto siguiente", "close": "Cerrar", "download": "Descargar", "share": "Compartir", "play": "Iniciar presentación", "pause": "Pausar presentación" },
+    "alt": {
+      "1": "Fachada del hotel de noche con el cartel iluminado", "2": "Pileta vista desde arriba, con sombrillas amarillas", "3": "Pileta y solárium vistos desde arriba", "4": "Jardín y pileta con sombrillas amarillas",
+      "5": "Jardín con cama balinesa y mesas junto a la pileta", "6": "Pileta de día rodeada de palmeras", "7": "Pileta iluminada de azul por la noche", "8": "Cama balinesa con almohadones amarillos",
+      "9": "Sillones colgantes en el jardín entre las palmeras", "10": "Rincón de descanso con cama balinesa y escalera", "11": "Pasillo de ladrillo con césped entre las habitaciones", "12": "Pileta de noche vista desde arriba",
+      "13": "Habitación doble con cama sommier", "14": "Habitación con TV, aire acondicionado y escritorio", "15": "Habitación triple con cama doble y camas individuales", "16": "Habitación con cama doble y dos camas individuales",
+      "17": "Habitación con cama doble y dos camas individuales", "18": "Habitación con cama doble y una cama individual", "19": "Baño privado con ducha", "20": "Habitación doble con placard y cama sommier",
+      "21": "Desayuno servido: café, tostadas, frutas y medialunas", "22": "Buffet de desayuno con frutas y jugos", "23": "Café con leche, torta y frutas del desayuno"
+    }
+  },
+  "location": {
+    "title": "Cómo llegar y qué hacer", "intro": "Estamos en Puerto Iguazú, cerca de todo lo que querés conocer.", "headAlt": "Fachada del hotel de noche", "openMaps": "Abrir en Google Maps",
+    "dayTitle": "Un día posible en Iguazú", "dayText": "Una idea para aprovechar el día, de la mañana a la noche.", "placesTitle": "Lugares cerca del hotel",
+    "day": {
+      "d1": { "t": "Desayuno en el hotel", "d": "Buffet incluido. Se sirve hasta las 10:00." },
+      "d2": { "t": "Salida a las Cataratas", "d": "Son 20 minutos desde el hotel. Conviene ir temprano, hay menos gente y menos calor." },
+      "d3": { "t": "Vuelta y pileta", "d": "Para descansar después de caminar. Pedí las toallas en recepción." },
+      "d4": { "t": "Bar de la pileta", "d": "Abre a las 18:00 y cierra a las 23:00." },
+      "d5": { "t": "Paseo por La Aripuca", "d": "Está a dos cuadras, se llega caminando. El shopping IPS queda a 100 metros." }
+    },
+    "places": {
+      "aripuca": { "t": "La Aripuca", "d": "Atracción cultural y ecológica. A dos cuadras del hotel, se visita a pie." },
+      "ips": { "t": "Shopping IPS", "d": "Centro comercial a 100 metros del hotel. Abre hasta la medianoche." },
+      "cultura": { "t": "Cultura Park", "d": "Atracciones pensadas para los más chicos." },
+      "fly": { "t": "Fly Park", "d": "Diversión y aventura para quienes buscan algo de acción." },
+      "guira": { "t": "Güirá Oga", "d": "Refugio de aves para conocer la naturaleza de la zona." }
+    }
+  },
+  "contact": { "form": { "title": "Envianos tu consulta", "name": "Nombre", "email": "Email", "phone": "Teléfono", "message": "Mensaje", "messagePh": "Contanos qué necesitás: fechas, cantidad de personas, dudas…", "checkIn": "Llegada (opcional)", "checkOut": "Salida (opcional)", "send": "Enviar consulta", "sending": "Enviando…", "ok": "¡Listo! Recibimos tu mensaje y te respondemos pronto.", "error": "No pudimos enviar el mensaje. Probá de nuevo o escribinos por WhatsApp.", "required": "Campos obligatorios" }, "title": "Contacto", "intro": "Escribinos y te respondemos con disponibilidad y precio.", "headAlt": "Pasillo de ladrillo con césped", "whatsapp": "WhatsApp", "email": "Email", "location": "Ubicación", "openMaps": "Abrir en Google Maps", "faqTitle": "Preguntas frecuentes" },
+  "reserve": { "title": "Reservá tu estadía", "text": "Elegí las fechas y cuántas personas viajan. Vas a ver los precios del día, con desayuno, pileta y estacionamiento incluidos.", "alt": "¿Preferís hablar con una persona?", "altLink": "Escribinos por WhatsApp" },
+  "faq": {
+    "hours": { "q": "¿A qué hora es la entrada y la salida?", "a": "La entrada (check-in) es desde las 13:00 y la salida (check-out) antes de las 10:00. El desayuno se sirve de 7:00 a 10:00." },
+    "kids": { "q": "¿Aceptan niños y mascotas?", "a": "Sí, los niños son bienvenidos. Los menores de 18 años no pueden reservar sin un adulto. Hasta 2 años comparten habitación con sus padres (máximo dos menores por habitación). Por el momento el hotel no recibe mascotas." },
+    "cleaning": { "q": "¿Qué incluye la limpieza?", "a": "Todas las habitaciones tienen shampoo, crema de enjuague y jabón, y limpieza diaria. En recepción podés pedir toallas para la pileta." },
+    "near": { "q": "¿Qué hay para hacer cerca del hotel?", "a": "A dos cuadras está La Aripuca; también hay Cultura Park para los más chicos, Fly Park y el refugio de aves Güirá Oga. Las Cataratas quedan a 20 minutos." },
+    "book": { "q": "¿Cómo reservo?", "a": "Elegí las fechas en el buscador, mirá las habitaciones disponibles con su precio y reservá online. Si preferís, también podés escribirnos por WhatsApp." }
+  },
+  "notFound": { "title": "No encontramos esta página", "text": "Puede que el enlace sea viejo o tenga un error.", "back": "Volver al inicio" }
+}
