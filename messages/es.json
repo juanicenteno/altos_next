@@ -47,7 +47,7 @@
     "roomsTitle": "Nuestras habitaciones", "roomsText": "Todas con aire acondicionado, TV, baño privado y desayuno incluido. Elegí según cuántas personas viajan.",
     "includesTitle": "Todo esto está incluido en tu estadía", "includesText": "Sin sorpresas: lo que ves acá ya viene con tu reserva.", "allServices": "Ver todos los servicios",
     "photosTitle": "Conocé el hotel", "photosText": "Pileta, jardín, habitaciones y desayuno. Estas son fotos reales del hotel.", "allPhotos": "Ver todas las fotos",
-    "locationTitle": "Ubicación", "locationText": "Estamos en Puerto Iguazú. Las Cataratas del Iguazú quedan a 20 minutos y La Aripuca a dos cuadras, a pie. A 100 metros hay un shopping abierto hasta la medianoche.", "locationBtn": "Cómo llegar y qué hacer",
+    "locationTitle": "Ubicación", "locationText": "Estamos en Puerto Iguazú. Las Cataratas del Iguazú quedan a 20 minutos y La Aripuca a dos cuadras, a pie. Para compras, el Duty Free Shop está junto al paso fronterizo con Brasil.", "locationBtn": "Cómo llegar y qué hacer",
     "doubtTitle": "¿Tenés una duda?", "doubtText": "Escribinos por WhatsApp. Te respondemos con disponibilidad y precio.",
     "faqTitle": "Preguntas frecuentes"
   },
@@ -99,11 +99,11 @@
       "d2": { "t": "Salida a las Cataratas", "d": "Son 20 minutos desde el hotel. Conviene ir temprano, hay menos gente y menos calor." },
       "d3": { "t": "Vuelta y pileta", "d": "Para descansar después de caminar. Pedí las toallas en recepción." },
       "d4": { "t": "Bar de la pileta", "d": "Abre a las 18:00 y cierra a las 23:00." },
-      "d5": { "t": "Paseo por La Aripuca", "d": "Está a dos cuadras, se llega caminando. El shopping IPS queda a 100 metros." }
+      "d5": { "t": "Paseo por La Aripuca", "d": "Está a dos cuadras, se llega caminando." }
     },
     "places": {
       "aripuca": { "t": "La Aripuca", "d": "Atracción cultural y ecológica. A dos cuadras del hotel, se visita a pie." },
-      "ips": { "t": "Shopping IPS", "d": "Centro comercial a 100 metros del hotel. Abre hasta la medianoche." },
+      "dutyfree": { "t": "Duty Free Shop", "d": "Tienda libre de impuestos sobre la Ruta Nacional 12, junto al paso fronterizo con Brasil. Llevá tu documento para comprar." },
       "cultura": { "t": "Cultura Park", "d": "Atracciones pensadas para los más chicos." },
       "fly": { "t": "Fly Park", "d": "Diversión y aventura para quienes buscan algo de acción." },
       "guira": { "t": "Güirá Oga", "d": "Refugio de aves para conocer la naturaleza de la zona." }

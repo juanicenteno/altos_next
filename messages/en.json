@@ -47,7 +47,7 @@
     "roomsTitle": "Our rooms", "roomsText": "All with air conditioning, TV, private bathroom and breakfast included. Choose by how many people are travelling.",
     "includesTitle": "All of this is included in your stay", "includesText": "No surprises: what you see here comes with your booking.", "allServices": "See all services",
     "photosTitle": "See the hotel", "photosText": "Pool, garden, rooms and breakfast. These are real photos of the hotel.", "allPhotos": "See all photos",
-    "locationTitle": "Location", "locationText": "We are in Puerto Iguazú. Iguazú Falls are 20 minutes away and La Aripuca is two blocks away, on foot. 100 metres from the hotel there is a shopping mall open until midnight.", "locationBtn": "Getting here and things to do",
+    "locationTitle": "Location", "locationText": "We are in Puerto Iguazú. Iguazú Falls are 20 minutes away and La Aripuca is two blocks away, on foot. For shopping, the Duty Free Shop is next to the border crossing with Brazil.", "locationBtn": "Getting here and things to do",
     "doubtTitle": "Any questions?", "doubtText": "Message us on WhatsApp. We reply with availability and price.",
     "faqTitle": "Frequently asked questions"
   },
@@ -99,11 +99,11 @@
       "d2": { "t": "Off to the Falls", "d": "It is 20 minutes from the hotel. Going early is best: fewer people and less heat." },
       "d3": { "t": "Back to the pool", "d": "To rest after walking. Ask for towels at reception." },
       "d4": { "t": "Pool bar", "d": "Opens at 18:00 and closes at 23:00." },
-      "d5": { "t": "A walk to La Aripuca", "d": "It is two blocks away, you can walk there. The IPS mall is 100 metres away." }
+      "d5": { "t": "A walk to La Aripuca", "d": "It is two blocks away, you can walk there." }
     },
     "places": {
       "aripuca": { "t": "La Aripuca", "d": "A cultural and ecological attraction. Two blocks from the hotel, you can visit on foot." },
-      "ips": { "t": "IPS Mall", "d": "Shopping centre 100 metres from the hotel. Open until midnight." },
+      "dutyfree": { "t": "Duty Free Shop", "d": "Tax-free store on National Route 12, next to the border crossing with Brazil. Bring your ID to shop." },
       "cultura": { "t": "Cultura Park", "d": "Attractions designed for the little ones." },
       "fly": { "t": "Fly Park", "d": "Fun and adventure for those looking for some action." },
       "guira": { "t": "Güirá Oga", "d": "A bird refuge to get to know the nature of the area." }

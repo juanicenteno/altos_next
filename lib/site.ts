@@ -39,7 +39,7 @@ export const ROOMS: { slug: RoomSlug; guests: number; img: string; images: strin
 export const FACT_KEYS = ['cataratas', 'aripuca', 'included', 'parking'] as const;
 export const INCLUDE_KEYS = ['breakfast', 'pool', 'bar', 'parking', 'wifi', 'rooms'] as const;
 export const DAY_KEYS = [['7:00', 'd1'], ['9:00', 'd2'], ['15:00', 'd3'], ['18:00', 'd4'], ['20:00', 'd5']] as const;
-export const PLACE_KEYS = ['aripuca', 'ips', 'cultura', 'fly', 'guira'] as const;
+export const PLACE_KEYS = ['aripuca', 'dutyfree', 'cultura', 'fly', 'guira'] as const;
 export const FAQ_KEYS = ['hours', 'kids', 'cleaning', 'near', 'book'] as const;
 export const ROOM_COMMON_FEATURES = ['ac', 'tv', 'bath', 'wifi', 'safe', 'hair', 'breakfast', 'pool', 'parking'] as const;
 

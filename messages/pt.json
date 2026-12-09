@@ -47,7 +47,7 @@
     "roomsTitle": "Nossos quartos", "roomsText": "Todos com ar-condicionado, TV, banheiro privativo e café da manhã incluído. Escolha conforme o número de pessoas.",
     "includesTitle": "Tudo isto está incluído na sua estadia", "includesText": "Sem surpresas: o que você vê aqui já vem com a sua reserva.", "allServices": "Ver todos os serviços",
     "photosTitle": "Conheça o hotel", "photosText": "Piscina, jardim, quartos e café da manhã. Estas são fotos reais do hotel.", "allPhotos": "Ver todas as fotos",
-    "locationTitle": "Localização", "locationText": "Estamos em Puerto Iguazú. As Cataratas ficam a 20 minutos e La Aripuca a duas quadras, a pé. A 100 metros há um shopping aberto até a meia-noite.", "locationBtn": "Como chegar e o que fazer",
+    "locationTitle": "Localização", "locationText": "Estamos em Puerto Iguazú. As Cataratas ficam a 20 minutos e La Aripuca a duas quadras, a pé. Para compras, o Duty Free Shop fica junto à fronteira com o Brasil.", "locationBtn": "Como chegar e o que fazer",
     "doubtTitle": "Tem alguma dúvida?", "doubtText": "Escreva pelo WhatsApp. Respondemos com disponibilidade e preço.",
     "faqTitle": "Perguntas frequentes"
   },
@@ -99,11 +99,11 @@
       "d2": { "t": "Saída para as Cataratas", "d": "São 20 minutos do hotel. Convém ir cedo: há menos gente e menos calor." },
       "d3": { "t": "Volta e piscina", "d": "Para descansar depois de caminhar. Peça as toalhas na recepção." },
       "d4": { "t": "Bar da piscina", "d": "Abre às 18:00 e fecha às 23:00." },
-      "d5": { "t": "Passeio por La Aripuca", "d": "Fica a duas quadras, dá para ir a pé. O shopping IPS fica a 100 metros." }
+      "d5": { "t": "Passeio por La Aripuca", "d": "Fica a duas quadras, dá para ir a pé." }
     },
     "places": {
       "aripuca": { "t": "La Aripuca", "d": "Atração cultural e ecológica. A duas quadras do hotel, visita-se a pé." },
-      "ips": { "t": "Shopping IPS", "d": "Centro comercial a 100 metros do hotel. Aberto até a meia-noite." },
+      "dutyfree": { "t": "Duty Free Shop", "d": "Loja livre de impostos na Rota Nacional 12, junto à fronteira com o Brasil. Leve seu documento para comprar." },
       "cultura": { "t": "Cultura Park", "d": "Atrações pensadas para os pequenos." },
       "fly": { "t": "Fly Park", "d": "Diversão e aventura para quem procura um pouco de ação." },
       "guira": { "t": "Güirá Oga", "d": "Refúgio de aves para conhecer a natureza da região." }
