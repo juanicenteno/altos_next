@@ -4,9 +4,9 @@ export const SITE = {
   name: 'Altos del Iguazú Hotel',
   url: 'https://www.altosdeliguazuhotel.com',
   // Mismo número que publica la web actual de PxSol (telephone del JSON-LD de producción).
-  whatsapp: '5493764804006',
-  whatsappLabel: '+54 9 3764 80-4006',
-  phone: '+5493764804006',
+  whatsapp: '5491176848037',
+  whatsappLabel: '+54 9 11 7684-8037',
+  phone: '+5491176848037',
   // Dirección y coordenadas tal como las publica hoy la web de producción (Google ya las tiene).
   address: { street: 'Av. de los Trabajadores 100', postalCode: 'N3370', city: 'Puerto Iguazú', region: 'Misiones', country: 'AR' },
   geo: { lat: -25.6157945, lng: -54.5613996 },
